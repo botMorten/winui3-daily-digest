@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — November 29, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/29.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/29.md</guid>
+      <pubDate>Sun, 29 Nov 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — November 29, 2026 Daily activity window: Nov 28, 08:30:12 → Nov 29, 08:30:12 PST. Seven-day searches also checked for missed coverage; the retained aggregate coverage marker is Nov 22 because earlier completeness gaps remain. Archive: Strongest takeaways New C# and C++/WinRT reports describe two-way enum x:Bind crashes on package 2.7.0; repros exist, but neither diagnosis nor workaround is maintainer-confirmed. A real Electron-to-WinUI migration produced practical title-bar and vector-scaling fixes—not a new SDK release. A fullscreen-video developer reports cursor hiding breaks during background work; there is no verified fix in the thread. Community experience An Electron-to-WinUI migration hits title-bar and vector-icon snags. Codex-Usage-UI, original plan Nov 24; new testing follow-ups and merged app fixes Nov 29. After compact-mode toggling repeat</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — November 28, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/28.md</link>
