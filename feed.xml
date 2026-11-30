@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — November 30, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/30.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/30.md</guid>
+      <pubDate>Mon, 30 Nov 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — November 30, 2026 Daily activity window: Nov 29, 08:30:12 → Nov 30, 08:30:12 PST. Seven-day searches also checked for missed items; the retained aggregate coverage marker remains Nov 22 because earlier completeness gaps persist. Archive: Strongest takeaways A new multi-window shutdown report describes a process surviving Application.Exit(), potentially blocking updaters; the workaround remains reporter-supplied. TreeView selection and NumberBox expression handling have concrete fix proposals, but neither is merged or shipped. A community MVVM library adds beta WinUI support; FireBrick provides a shipping example of live localization and window-state handling. Community experience Missed coverage: FireBrick ships live localization and window-state persistence. FireBrick v1.4.0, Nov 28 at 19:06 PST (Nov 29 UTC), caught up today. The WinUI 3 firewall fro</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — November 29, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/29.md</link>
