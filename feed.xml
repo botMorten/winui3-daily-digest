@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 1, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/01.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/01.md</guid>
+      <pubDate>Tue, 01 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 1, 2026 Daily focus: Nov 30, 08:31:15 → Dec 1, 08:31:15 PST, with seven-day searches for missed items. Historical completeness gaps since Nov 22 remain; this is not a claim of uninterrupted coverage. Archive: Strongest takeaways Fixes for stalled image downloads and keyboard-scroll jitter merged into WinUI source; neither is verified in a released SDK package. Packaging remains a practical pain point: a new MakePri report turns a checkout folder named pt into an unexpected resource-language qualifier. DevWinUI 11.2.0 improves operation progress and SidebarView, but upgrades need attention to breaking dialog-owner API changes. Community experience MakePri reportedly mistakes checkout names for resource languages — WindowsAppSDK #7013, Nov 30. A Microsoft repository member reports that upgrading PowerToys to MSIX BuildTools 1.7.261102100 broke </description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — November 30, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/30.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/03.md</guid>
       <pubDate>Sat, 03 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer digest — October 3, 2026 Archive: Revised October 3, 13:58 PDT; collection cutoff 13:57:00 PDT. Latest-day focus: Oct 2, 13:57:00 → Oct 3, 13:57:00 PDT. Seven-day catch-up: Sept 26–Oct 3, continuing partial initial coverage. Useful verified stories from this morning are retained, with earlier-window activity labeled separately. A shipping community control fills another gap: RibbonSpace now supports plain WinUI 3, with concrete porting lessons. Important correction to this morning&apos;s ItemsView story: new contributor tests implicate stable releases too; Loaded plus dispatcher deferral is not a sufficient zero-viewport guard. Search works, source access still doesn&apos;t: DuckDuckGo surfaced human Stack Overflow Q&amp;A, but blocked originals and unverified dates prevent treating snippets as new fixes. Community experience RibbonSpace 1.1.0 brings an Office-style ribbon to plain W</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 2, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/02.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/02.md</guid>
-      <pubDate>Fri, 02 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 2, 2026 Coverage: October 1, 08:30 → October 2, 08:30 PDT. Seven-day catch-up searches; previously reported stories excluded. Overall coverage is partial. Takeaways Packaging gets tangible fixes: a published MSIX BuildTools update addresses resource/publish failures—not merely a promised source change. Practical gotchas: scope WindowsAppSDKSelfContained to the executable, and don’t equate successful notification calls with visible toasts. Input performance: fresh ColorPicker reports implicate high mouse polling rates; users provide a mitigation and debugging evidence, not a confirmed framework fix. Community experience SimpleFiles: a student ships a native file manager. Reddit r/SideProject, October 1. The author describes a C#/WinUI 3/.NET 8 app now free in the Store, with spacebar previews, targeted installer cleanup and encrypted media stre</description>
     </item>
   </channel>
 </rss>
