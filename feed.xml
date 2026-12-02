@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 2, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/02.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/02.md</guid>
+      <pubDate>Wed, 02 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 2, 2026 Daily focus: Dec 1, 08:31:41 → Dec 2, 08:31:41 PST, plus seven-day searches for missed items. Historical completeness gaps since Nov 22 remain. Archive: Strongest takeaways 2.7.1-experimental is out: window placement/sizing, TableView headers and simpler CMake consumption; experimental API users need migration checks. A new SDK 2.7.0 report demonstrates extended-titlebar GDI exhaustion; meanwhile, the multi-window shutdown fix has merged—but is not verified shipped. Yesterday’s MakePri checkout-path regression now has a published BuildTools version with a contributor’s fix claim. Community experience Extended title bars reportedly exhaust GDI resources — WindowsAppSDK #7018, Dec 2. A developer supplies an AppWindow-only, no-XAML comparison on SDK 2.7.0: plain windows keep GDI counts flat, while extended-titlebar windows leave roughly </description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 1, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/01.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/04.md</guid>
       <pubDate>Sun, 04 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 4, 2026 Coverage: new activity October 3–4, ending 08:30 PDT October 4; deduplicated seven-day catch-up from 08:30 PDT September 27. Broad collection remains partial, so the prior successful-coverage timestamp is preserved. Markdown archive: Strongest takeaways The newly released MSIX build tools now have a concrete Native AOT/F5 failure report involving an older task assembly. The reporter found a cache-cleanup workaround; this is not a confirmed framework fix. Human Stack Overflow Q&amp;A supplies practical RichEditBox theming, cursor and selection-scroll suggestions. Accepted answers establish community usefulness, not independently tested correctness. Yesterday’s TransformToVisual memory-growth report received a non-reproduction and a suggested C++/WinRT comparison—not confirmation that WinUI itself leaks. Community experience New MSIX build t</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer digest — October 3, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/03.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/03.md</guid>
-      <pubDate>Sat, 03 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer digest — October 3, 2026 Archive: Revised October 3, 13:58 PDT; collection cutoff 13:57:00 PDT. Latest-day focus: Oct 2, 13:57:00 → Oct 3, 13:57:00 PDT. Seven-day catch-up: Sept 26–Oct 3, continuing partial initial coverage. Useful verified stories from this morning are retained, with earlier-window activity labeled separately. A shipping community control fills another gap: RibbonSpace now supports plain WinUI 3, with concrete porting lessons. Important correction to this morning&apos;s ItemsView story: new contributor tests implicate stable releases too; Loaded plus dispatcher deferral is not a sufficient zero-viewport guard. Search works, source access still doesn&apos;t: DuckDuckGo surfaced human Stack Overflow Q&amp;A, but blocked originals and unverified dates prevent treating snippets as new fixes. Community experience RibbonSpace 1.1.0 brings an Office-style ribbon to plain W</description>
     </item>
   </channel>
 </rss>
