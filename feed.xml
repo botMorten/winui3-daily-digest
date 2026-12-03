@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 3, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/03.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/03.md</guid>
+      <pubDate>Thu, 03 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 3, 2026 Daily focus: Dec 2, 08:31:41 → Dec 3, 08:31:41 PST, plus seven-day discovery and labeled missed coverage. Historical completeness gaps since Nov 22 remain. Archive: Strongest takeaways The Turkish-culture XAML compiler fix merged; PowerToys adds a concrete accessibility impact report for scrolling bounce. A source merge still is not a shipped package. A missed SDK report supplies a packaged WinUI repro for activation failure on systems with UAC already disabled. Real-app contrasts: Bassoon demonstrates Reactor’s possibilities and remaining integration work; Fluent Scrobbler is now archived following its author’s API-access funding problem. Community experience Missed report: packaged activation fails with UAC disabled — WindowsAppSDK #7017, Dec 2. A PowerToys contributor traces Command Palette’s ENOTIMPL startup failure to packaged Ge</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 2, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/02.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/05.md</guid>
       <pubDate>Mon, 05 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 5, 2026 Coverage: October 4, 08:30 PDT → October 5, 08:30 PDT; deduplicated seven-day catch-up from September 28, 08:30 PDT. Broad collection remains partial; prior successful-coverage timestamps are preserved. Markdown archive: Strongest takeaways Hidden-window animations and missed visibility events have paired reproductions: explicitly gate background animation rather than assuming hiding a window stops its work. A new WebView2 loader report matters to PyWinRT and plugin hosts using AddDllDirectory; a downstream preload mitigation exists, but no WinUI fix is confirmed. Team WinUI published a practical inking walkthrough today. It uses the existing 2.5.4-experimental package—not a new stable release. Community experience OpenNet showcases a native C++/WinRT download client. Author announcement, October 5, 04:39 PDT. The project combines WinU</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 4, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/04.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/04.md</guid>
-      <pubDate>Sun, 04 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 4, 2026 Coverage: new activity October 3–4, ending 08:30 PDT October 4; deduplicated seven-day catch-up from 08:30 PDT September 27. Broad collection remains partial, so the prior successful-coverage timestamp is preserved. Markdown archive: Strongest takeaways The newly released MSIX build tools now have a concrete Native AOT/F5 failure report involving an older task assembly. The reporter found a cache-cleanup workaround; this is not a confirmed framework fix. Human Stack Overflow Q&amp;A supplies practical RichEditBox theming, cursor and selection-scroll suggestions. Accepted answers establish community usefulness, not independently tested correctness. Yesterday’s TransformToVisual memory-growth report received a non-reproduction and a suggested C++/WinRT comparison—not confirmation that WinUI itself leaks. Community experience New MSIX build t</description>
     </item>
   </channel>
 </rss>
