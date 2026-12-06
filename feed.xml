@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 6, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/06.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/06.md</guid>
+      <pubDate>Sun, 06 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 6, 2026 Daily focus: December 5, 08:31 → December 6, 08:31 PST. Catch-up search: November 29–December 6; older missed items are labeled below. Archive: Strongest takeaways A new ContentDialog report now has an isolated mouse-press repro. Waiting one dispatcher tick did not reliably help; after-release triggers avoided failures in the reporter’s samples—not a confirmed framework fix. Another developer reports no-change builds recompiling because XAML metadata member order changes. The small repro and the larger product exhibit different recurrence patterns. Missed release worth checking: Windows Community Toolkit 8.3 is published, including selection-automation, suggestion-popup lifecycle and theme fixes. Community experience FolderGuard ships startup repair in a self-contained WinUI app — MEIMAO-A, release published December 5 PST (December 6</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 5, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/05.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/08.md</guid>
       <pubDate>Thu, 08 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer digest — October 8, 2026 Primary window: October 7, 08:30 → October 8, 08:30 PDT. Seven-day catch-up: October 1–8; collection is partial. Archive: A new native title-bar leak report includes a concrete reporter-tested cleanup sequence for repeatedly opened windows. Source/compiler progress is real, but issue closure and an open animation PR are not evidence of released SDK fixes. Catch-up adoption signal: Console Mode has shipped stable 1.6 after its previously covered WinUI migration/alpha. Community experience Custom title bars can leave native resources behind after window closure. Windows App SDK issue, October 8: . A developer reports roughly 35 additional handles and 2–3 MB of private memory per open/close cycle in an unpackaged, self-contained WinUI 3 app using WinUI 2.3.9 / InteractiveExperiences 2.1.9; their debugger traces point to native title-bar composition</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 7, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/07.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/07.md</guid>
-      <pubDate>Wed, 07 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 7, 2026 Primary window: October 6, 8:30 a.m. → October 7, 8:30 a.m. PDT. Seven-day catch-up: September 30–October 7; broader coverage remains partial. Archive: Useful deployment lesson: an early WinUI 3 tray app pairs Velopack updating with a system-dismiss notification workaround that avoids reopening a quit app. Fresh diagnostics, not shipped fixes: new contributor tests sharpen the WebView2 DLL-loading regression and the distinction between hidden and minimized windows. A small, concrete compiler workaround: a Microsoft maintainer explains why putting a template&apos;s root element on its own line can unblock x:Bind compilation. Community experience OpenBackupManager: a real unpackaged WinUI 3 updater, with a notification trap. Amy Jeanes / GitHub, October 6; implementation committed at 2:04 p.m. PDT. The early-development backup project added V</description>
     </item>
   </channel>
 </rss>
