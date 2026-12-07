@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 7, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/07.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/07.md</guid>
+      <pubDate>Mon, 07 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 7, 2026 Daily focus: Dec 6, 08:31–Dec 7, 08:34 PST; seven-day catch-up also searched. Archive: Strongest takeaways Several previously reported crashes and leaks now have verified source merges: focused TabView removal, BreadcrumbBar RTL changes, and activation-factory ownership. Merged is not shipped; no released SDK containing these fixes was verified. A maintainer has closed the longstanding incremental-loading issue after two complementary fixes. Today’s development is the resolution confirmation, not brand-new merges. No fresh, independently verified app-launch or migration experience cleared today’s source-verification and dedup checks. The useful catch-up below is official migration guidance, not evidence of a shipped port. Community experience No additional verified new blog/Reddit experience to headline today. Search results surfaced </description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 6, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/06.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/09.md</guid>
       <pubDate>Fri, 09 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 9, 2026 Primary window: October 8, 08:30 → October 9, 08:30 PDT. Seven-day catch-up: October 2–9; previously reported items deduplicated. Collection is partial, so prior successful coverage timestamps remain unchanged. Archive: Accessibility: a new WebView2 repro links early initialization to repeating UI Automation trees; deferring until Loaded reportedly avoids it. Packaging: new MSIX BuildTools is available, but the subfolder feature still has a reported AOT/Release failure. Compiler progress: two WinUI compiler/projection fixes merged into source—not evidence that a released SDK contains them. Community experience WebView2 initialization timing can derail accessibility scans. WindowsAppSDK #6850, opened October 9: . A developer supplies four WinUI 3 scenarios: setting Source in XAML or calling EnsureCoreWebView2Async() before Loaded report</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer digest — October 8, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/08.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/08.md</guid>
-      <pubDate>Thu, 08 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer digest — October 8, 2026 Primary window: October 7, 08:30 → October 8, 08:30 PDT. Seven-day catch-up: October 1–8; collection is partial. Archive: A new native title-bar leak report includes a concrete reporter-tested cleanup sequence for repeatedly opened windows. Source/compiler progress is real, but issue closure and an open animation PR are not evidence of released SDK fixes. Catch-up adoption signal: Console Mode has shipped stable 1.6 after its previously covered WinUI migration/alpha. Community experience Custom title bars can leave native resources behind after window closure. Windows App SDK issue, October 8: . A developer reports roughly 35 additional handles and 2–3 MB of private memory per open/close cycle in an unpackaged, self-contained WinUI 3 app using WinUI 2.3.9 / InteractiveExperiences 2.1.9; their debugger traces point to native title-bar composition</description>
     </item>
   </channel>
 </rss>
