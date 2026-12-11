@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 11, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/11.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/11.md</guid>
+      <pubDate>Fri, 11 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 11, 2026 Daily focus: December 10, 08:30 → December 11, 08:30 PST. Seven-day catch-up: December 4–11; older unresolved coverage gaps remain. Archive: Shipping example: Zinc combines WinUI 3, Win2D and libghostty, with concrete startup-versus-package-size tradeoffs. New debugging targets: cross-window dialog deferrals, rounded-corner composition retention, and silent localization failures have repros—not confirmed fixes. One meaningful source fix landed: StaticResource lookup-cache correction merged to main. That does not establish SDK shipment. Community experience Zinc: a WinUI 3 terminal with practical performance lessons — zerebos, December 8; catch-up. Version 0.1.0 uses WinUI 3 for its interface, Win2D rendering and libghostty/ConPTY underneath, with x64/ARM64 installers and portable builds. The author reports approximately 0.6 seconds f</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 10, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/10.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/13.md</guid>
       <pubDate>Tue, 13 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 13, 2026 Coverage: October 12, 08:30:22 → October 13, 08:30 PDT; seven-day catch-up checked back to October 6. Broad-web coverage remains partial, so this is not a claim that every intervening item has been captured. Archive: Strongest takeaways Gallery 3.0 is out: self-contained experimental controls and practical samples bring API evaluation forward—but they are not production-stable APIs. A meaningful accessibility update: Microsoft reproduced the AI screenshot-description refusal and promises a future fix; no shipped package is confirmed. Production plumbing still matters: another developer reports weeks waiting for push-notification mapping support. Community experience AI screenshot descriptions: Microsoft reproduces the text-heavy UI refusal. WindowsAppSDK issue #6855, opened October 11, with a new October 12 response. Yesterday&apos;s repor</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 12, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/12.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/12.md</guid>
-      <pubDate>Mon, 12 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 12, 2026 Coverage: October 11, 08:31 → October 12, 08:30 PDT, plus a seven-day catch-up search through October 12. General-source coverage is partial; previously reported items are deduplicated. Archive: A new publisher report challenges the hidden-window workaround for Store-update hangs: suspended processes cannot process shutdown messages. Fresh XAML activity includes reusable-flyout binding limitations, hide/restore title-bar glitches, and a concrete Files-app argument for richer icons. An accessibility API’s corrupted descriptions have a Microsoft-confirmed internal fix pending release; screenshot refusals are a separate unresolved issue. Community experience Store-update hangs: a hidden window does not cover suspended background processes. WindowsAppSDK issue #6797, opened September 24; new developer report October 12. A second publisher</description>
     </item>
   </channel>
 </rss>
