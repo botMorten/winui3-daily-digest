@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 12, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/12.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/12.md</guid>
+      <pubDate>Sat, 12 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 12, 2026 Daily focus: December 11, 08:30 → December 12, 08:30 PST; seven-day catch-up checked through the same cutoff. Earlier incomplete coverage since November 22 remains unresolved. Archive: Most actionable: a contributor traces a previously reported UI Automation crash to an async Main apartment-state mistake, with a synchronous STA entry-point workaround to test. Real-world shipping: FluentCleaner upgrades its WinUI runtime and defers tab construction, while reporting a Store certification/registry-virtualization obstacle. Watch the evidence level: the CLI watch-mode failure is prerelease-only; today’s NumberBox/compiler fixes are proposals, not shipped repairs. Community experience FluentCleaner ships its WinUI upgrade—and a concrete Store/portable split. In 26.12.20 (GitHub release, December 12), the developer moves Modern from Windows</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 11, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/11.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/14.md</guid>
       <pubDate>Wed, 14 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 14, 2026 Primary window: October 13, 08:30 → October 14, 08:30 PDT. Seven-day search catch-up: October 7–14; general-source coverage is partial. Archive: Takeaways A real packaging improvement: the new MSIX BuildTools preview has a contributor-announced NativeAOT fix and a successful retest from the affected developer—not just a promised future patch. Startup and windowing deserve regression tests: new reports document an AppInstance launch deadlock and a minimize/restore exception in generated TabView apps. Neither is a confirmed shipped fix. Community experience AppInstance startup can hang after process-ID reuse. WindowsAppSDK issue, filed October 13: . A reporter diagnosed Snipping Tool on an Insider build using runtime 2.5.1, supplying wait chains, debugger stacks and a reproduction sequence in which an unrelated process inherits a stale </description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 13, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/13.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/13.md</guid>
-      <pubDate>Tue, 13 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 13, 2026 Coverage: October 12, 08:30:22 → October 13, 08:30 PDT; seven-day catch-up checked back to October 6. Broad-web coverage remains partial, so this is not a claim that every intervening item has been captured. Archive: Strongest takeaways Gallery 3.0 is out: self-contained experimental controls and practical samples bring API evaluation forward—but they are not production-stable APIs. A meaningful accessibility update: Microsoft reproduced the AI screenshot-description refusal and promises a future fix; no shipped package is confirmed. Production plumbing still matters: another developer reports weeks waiting for push-notification mapping support. Community experience AI screenshot descriptions: Microsoft reproduces the text-heavy UI refusal. WindowsAppSDK issue #6855, opened October 11, with a new October 12 response. Yesterday&apos;s repor</description>
     </item>
   </channel>
 </rss>
