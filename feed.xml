@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 13, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/13.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/13.md</guid>
+      <pubDate>Sun, 13 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 13, 2026 Daily focus: December 12, 08:30 → December 13, 08:30 PST; seven-day searches through the same cutoff. Earlier incomplete coverage since November 22 remains unresolved. Archive: Reliability: a new report places the previously covered single-instance startup hang on runtime 2.7.2; a separate text-layout report supplies a precise long-line crash boundary. Adoption: FluentFlyout’s hybrid WPF/WinUI experiment exposes concrete maintenance, package-size and native-window integration trade-offs. Evidence matters: today’s notification, UIA and text-layout repairs are proposals—not shipped fixes. Community experience Startup hang reported again on runtime 2.7.2. WindowsAppSDK #6860 opened October 13; a December 13 UTC/December 12 PST report describes four Snipping Tool processes waiting on another instance’s mutex, recovered by terminating all</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 12, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/12.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/15.md</guid>
       <pubDate>Thu, 15 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 15, 2026 Coverage: October 14, 08:30 → October 15, 08:30 PDT; seven-day catch-up through the same cutoff. General web coverage is partial. Archive: Two actionable new WinUI reports: a retained ItemContainerGenerator can reportedly reach a crash state, and compact NavigationView can lose its parent selection indicator after programmatic child selection. ContentDialog animation gets a source fix: merged into main, but no fixing NuGet release verified. Packaging progress, with a release-channel caveat: the WAP/AOT fix is promised for the next stable MSIX BuildTools release; the verified package remains preview. Community experience MSIX bundle signing: SHA384 setting apparently ignored — catch-up. WindowsAppSDK issue, opened October 13 Pacific (October 14 UTC): . A developer needing to sign an MSIX bundle with a SHA384 certificate reports that se</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 14, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/14.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/14.md</guid>
-      <pubDate>Wed, 14 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 14, 2026 Primary window: October 13, 08:30 → October 14, 08:30 PDT. Seven-day search catch-up: October 7–14; general-source coverage is partial. Archive: Takeaways A real packaging improvement: the new MSIX BuildTools preview has a contributor-announced NativeAOT fix and a successful retest from the affected developer—not just a promised future patch. Startup and windowing deserve regression tests: new reports document an AppInstance launch deadlock and a minimize/restore exception in generated TabView apps. Neither is a confirmed shipped fix. Community experience AppInstance startup can hang after process-ID reuse. WindowsAppSDK issue, filed October 13: . A reporter diagnosed Snipping Tool on an Insider build using runtime 2.5.1, supplying wait chains, debugger stacks and a reproduction sequence in which an unrelated process inherits a stale </description>
     </item>
   </channel>
 </rss>
