@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 14, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/14.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/14.md</guid>
+      <pubDate>Mon, 14 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 14, 2026 Daily focus: December 13, 08:30 → December 14, 08:30 PST; seven-day catch-up also searched. The inherited coverage gap since November 22 remains unclosed. Archive: Strongest takeaways Three WinUI source fixes landed: closed-window resource retention, partial reduced-motion scrolling, and entrance-animation flashing. No new SDK shipment was verified. A shipping WinUI utility offers a practical UIAccess/MSIX signing example; administrative installation does not mean an always-elevated app. Fresh startup/deployment reports have stronger reproductions, but diagnoses and reliable repairs remain unresolved. Community experience Runtime registration can look healthy while app startup still fails. WindowsAppSDK issue, opened December 14: . A developer reports several framework-dependent apps failing with class-not-registered errors despite s</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 13, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/13.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/16.md</guid>
       <pubDate>Fri, 16 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 16, 2026 Coverage: October 15, 08:30 → October 16, 08:30 PDT; seven-day catch-up through the same cutoff. General web coverage is partial. Archive: Build trap explained: .1 Windows TFMs select preview CsWinRT 3.0 projections; current Windows App SDK projects should stay on .0, a maintainer says. Yesterday’s NavigationView problem gets a reporter-tested workaround: reset the item’s expansion state when the pane closes; this is not a framework fix. Fresh API/UX reports: an ItemCollection can outlive its owner but reject mutation, and experimental TableView column resizing lacks the expected cursor. Community experience Why .1 target-framework versions break current WinUI builds — new maintainer explanation. WindowsAppSDK issue opened October 13; new response October 15: . A Microsoft member explains that Windows TFMs ending in .1 select the rewr</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 15, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/15.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/15.md</guid>
-      <pubDate>Thu, 15 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 15, 2026 Coverage: October 14, 08:30 → October 15, 08:30 PDT; seven-day catch-up through the same cutoff. General web coverage is partial. Archive: Two actionable new WinUI reports: a retained ItemContainerGenerator can reportedly reach a crash state, and compact NavigationView can lose its parent selection indicator after programmatic child selection. ContentDialog animation gets a source fix: merged into main, but no fixing NuGet release verified. Packaging progress, with a release-channel caveat: the WAP/AOT fix is promised for the next stable MSIX BuildTools release; the verified package remains preview. Community experience MSIX bundle signing: SHA384 setting apparently ignored — catch-up. WindowsAppSDK issue, opened October 13 Pacific (October 14 UTC): . A developer needing to sign an MSIX bundle with a SHA384 certificate reports that se</description>
     </item>
   </channel>
 </rss>
