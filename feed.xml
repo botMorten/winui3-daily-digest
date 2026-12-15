@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 15, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/15.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/15.md</guid>
+      <pubDate>Tue, 15 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 15, 2026 Daily focus: December 14, 08:30 → December 15, 08:30 PST; seven-day catch-up also searched. The inherited coverage gap since November 22 remains unclosed. Archive: Strongest takeaways A page-memory investigation distinguishes XAML-diagnostics retention from a release-app leak; measuring without the debugger is the immediate workaround. Fresh composition-performance and text-accessibility reports provide concrete repros, but proposed repairs are not released fixes. PowerToys&apos; release preview packages WinUI window-lifecycle fixes; no newer Windows App SDK release was verified. Community experience WinUI unit-test template has a reported property-name typo. WindowsAppSDK issue, opened December 14: . A developer traced the C# test template to misspelled WinUIDSKReferences rather than WinUISDKReferences; contributor riverar acknowledged t</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 14, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/14.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/17.md</guid>
       <pubDate>Sat, 17 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 17, 2026 Coverage: October 16, 08:30 → October 17, 08:30 PDT; seven-day catch-up checked where accessible. Archive: Takeaways A standalone WinUI repro separates two Windows AI problems: structured responses that exceed a diagnostic wait and successful responses that never report progress. Unpackaged unit testing gets a contributor-provided working sample; NavigationView fixes are still draft source work, not shipped packages. Older OCR failures now have concrete successful retests, while image-description fixes still lack a public delivery date. Community experience Structured JSON: a silent operation is not necessarily a hung operation. WindowsAppSDK issues, October 16: and . A packaged, self-contained WinUI C# repro on 2.5.4-experimental produced valid, 424-word JSON after about 82 seconds with zero progress callbacks; ordinary text generati</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 16, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/16.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/16.md</guid>
-      <pubDate>Fri, 16 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 16, 2026 Coverage: October 15, 08:30 → October 16, 08:30 PDT; seven-day catch-up through the same cutoff. General web coverage is partial. Archive: Build trap explained: .1 Windows TFMs select preview CsWinRT 3.0 projections; current Windows App SDK projects should stay on .0, a maintainer says. Yesterday’s NavigationView problem gets a reporter-tested workaround: reset the item’s expansion state when the pane closes; this is not a framework fix. Fresh API/UX reports: an ItemCollection can outlive its owner but reject mutation, and experimental TableView column resizing lacks the expected cursor. Community experience Why .1 target-framework versions break current WinUI builds — new maintainer explanation. WindowsAppSDK issue opened October 13; new response October 15: . A Microsoft member explains that Windows TFMs ending in .1 select the rewr</description>
     </item>
   </channel>
 </rss>
