@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer digest — December 16, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/16.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/16.md</guid>
+      <pubDate>Wed, 16 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer digest — December 16, 2026 Daily focus: Dec 15, 08:30–Dec 16, 08:30 PST; seven-day catch-up searches: Dec 9–16. Archive: Best real-world read: PowerMail’s developer explains what actually improved resize, memory and first-open behavior—and which assumptions proved wrong. Actionable platform warning: Windows 10 display-state failures get a Microsoft-member workaround; a public SDK fix is still pending. WinUI source progresses: timer retention, grouped-reset handling and an F7 crash have merged fixes; that does not establish NuGet availability. Community experience PowerMail’s performance postmortem is today’s best practical read. Raiken, Dec 16. The developer reports reducing first-open WinRT wrappers from roughly 28,900 to 16,500 by reusing UI and deferring unnecessary elements; release-build median time fell from 706 to 503 ms across three runs, with a workload-noise c</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 15, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/15.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/18.md</guid>
       <pubDate>Sun, 18 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 18, 2026 Coverage: October 17, 08:30 → October 18, 08:30 PDT; seven-day catch-up checked where accessible. Archive: Takeaways A queued-Flyout theme-change crash now has a merged source fix and regression test—but no identified shipping SDK package. Quiet on verified app releases and independent developer reports; search gaps mean that is not a claim that the community was inactive. A useful migration-documentation catch-up spells out where experimental WinUI inking still differs from UWP: namespace changes are only the beginning. Community experience No newly verified independent app-release, migration-experience or Reddit item cleared today&apos;s recency and dedup checks. Yesterday&apos;s SDK problem reports are not repeated without new evidence. News/releases Catch-up: UWP ink migration has concrete API gaps, not just renamed namespaces. Microsoft Le</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 17, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/17.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/17.md</guid>
-      <pubDate>Sat, 17 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 17, 2026 Coverage: October 16, 08:30 → October 17, 08:30 PDT; seven-day catch-up checked where accessible. Archive: Takeaways A standalone WinUI repro separates two Windows AI problems: structured responses that exceed a diagnostic wait and successful responses that never report progress. Unpackaged unit testing gets a contributor-provided working sample; NavigationView fixes are still draft source work, not shipped packages. Older OCR failures now have concrete successful retests, while image-description fixes still lack a public delivery date. Community experience Structured JSON: a silent operation is not necessarily a hung operation. WindowsAppSDK issues, October 16: and . A packaged, self-contained WinUI C# repro on 2.5.4-experimental produced valid, 424-word JSON after about 82 seconds with zero progress callbacks; ordinary text generati</description>
     </item>
   </channel>
 </rss>
