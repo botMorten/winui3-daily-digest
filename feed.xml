@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 18, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/18.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/18.md</guid>
+      <pubDate>Fri, 18 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 18, 2026 Daily focus: December 17, 08:30–December 18, 08:30 PST; seven-day discovery catch-up through the same cutoff. Archive: Several concrete fixes reached source main: dialog deferrals, hyperlink selection and NavigationView accessibility. None is verified as shipped in an SDK package. Layout heads-up: a merged change lowers ToggleSwitch&apos;s default minimum width from 154 to 48 pixels; existing layouts may need an explicit minimum. Useful deployment catch-up: a developer&apos;s UIAccess/MSIX recipe explains why signing the installer alone can leave an app unable to launch. Community experience UIAccess + MSIX: sign the executable inside the package — WindowsAppSDK #1669 comment, missed-coverage catch-up, posted December 13; December 17&apos;s edit only reformatted its example link. A developer reports a working sideloaded WinUI 3/.NET 9/SDK 1.6 app o</description>
+    </item>
     <item>
       <title>WinUI 3 developer digest — December 17, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/17.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/20.md</guid>
       <pubDate>Tue, 20 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 20, 2026 Daily window: October 19, 08:30 → October 20, 08:30 PDT. Seven-day catch-up: October 13–20; older discoveries are labeled below. Archive: A practical packaging warning: a new MSIX report says Advertising ID reads can remain cached after the user changes their privacy setting; no maintainer confirmation yet. Real applications, not just framework demos: catch-up discoveries include a native mail/calendar client and an open-source Run-dialog alternative, with useful distinctions between polished UI and product completeness. A new official Chart walkthrough is genuinely practical: it explains experimental resource/deployment gotchas and data-refresh behavior. It is not a new SDK release. Community experience MSIX Advertising ID may ignore subsequent privacy-setting changes. WindowsAppSDK issue, October 19 PDT. A C++/WinRT developer report</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 19, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/19.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/19.md</guid>
-      <pubDate>Mon, 19 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 19, 2026 Primary window: October 18, 08:30 → October 19, 08:30 PDT. Seven-day catch-up: October 12–19. Archive: Deployment gotcha: a new Windows App SDK 2.5.1 report describes Windows ML initialization failing across an unpackaged, self-contained EXE/DLL boundary; its workaround is reporter-supplied, not a confirmed SDK fix. NavigationView repairs are proposed, not shipped: new work targets stale ancestor selection and missing top-navigation chevrons. Old AI limitation, fresh clarification: a Microsoft contributor closed a WinUI-app structured-output request today, saying support already exists. That is not a new release—and the documentation checked still labels the relevant API experimental. Community experience Windows ML initialization can pick the wrong deployment path in a DLL. GitHub / WindowsAppSDK, October 19. PetrMinar reports an unp</description>
     </item>
   </channel>
 </rss>
