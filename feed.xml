@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 19, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/19.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/19.md</guid>
+      <pubDate>Sat, 19 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 19, 2026 Daily focus: December 18, 08:30–December 19, 08:30 PST. Seven-day catch-up: December 12–19. The older coverage gap since November 22 remains unclosed. Archive: Strongest takeaways The Native-AOT XAML compiler has merged into main. That is meaningful progress for build tooling, but not a shipped SDK update—and its reported XAML-stage gains are not equivalent to faster whole builds. New reports expose runtime-template crashes, RTL text rendering failures and composition teardown hazards. Most have detailed developer evidence, not maintainer-confirmed fixes. Microsoft&apos;s Xbox Rust preview is provoking a fresh WinUI adoption debate. Its advertised performance is app-specific, not a controlled GPUI-versus-WinUI benchmark. Community experience Unpackaged Windows ML: a runtime identifier resolves provider registration — WindowsAppSDK Issue, </description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 18, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/18.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/21.md</guid>
       <pubDate>Wed, 21 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 21, 2026 Daily window: October 20, 08:30 → October 21, 08:30 PDT. Seven-day catch-up: October 14–21; older discoveries are labeled. Archive: A valuable debugging reversal: a WinUI/XAML-islands crash previously blamed on runtime registration now points mainly to the app’s own reentrant layout code. Field validation is still pending. Unpackaged deployment has two concrete edge cases to investigate: stale notification branding and a reported PRI resource-path allocation bug. Neither is a confirmed, shipped SDK fix. Real-app catch-up: TrenchHQ demonstrates reusable multi-monitor overlays with a WinUI 3/.NET shell and Rust/Node helpers—not just another control demo. Community experience A customer-crash investigation changes direction. WindowsAppSDK #6724, originally August 27; substantive update October 21. The developer captured originating stowe</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 20, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/20.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/20.md</guid>
-      <pubDate>Tue, 20 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 20, 2026 Daily window: October 19, 08:30 → October 20, 08:30 PDT. Seven-day catch-up: October 13–20; older discoveries are labeled below. Archive: A practical packaging warning: a new MSIX report says Advertising ID reads can remain cached after the user changes their privacy setting; no maintainer confirmation yet. Real applications, not just framework demos: catch-up discoveries include a native mail/calendar client and an open-source Run-dialog alternative, with useful distinctions between polished UI and product completeness. A new official Chart walkthrough is genuinely practical: it explains experimental resource/deployment gotchas and data-refresh behavior. It is not a new SDK release. Community experience MSIX Advertising ID may ignore subsequent privacy-setting changes. WindowsAppSDK issue, October 19 PDT. A C++/WinRT developer report</description>
     </item>
   </channel>
 </rss>
