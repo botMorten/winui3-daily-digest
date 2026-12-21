@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 21, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/21.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/21.md</guid>
+      <pubDate>Mon, 21 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 21, 2026 Daily focus: December 20, 08:30–December 21, 08:30 PST. Seven-day catch-up: December 14–21. The older coverage gap since November 22 remains unclosed. Archive: Strongest takeaways Yesterday&apos;s unresolved NativeAOT crash now has a reporter-confirmed application XML-serialization diagnosis, not a WinUI framework fix. A Win32-dialog XAML Islands keyboard fix merged to main; SDK shipment is unverified, and Enter/Escape limitations remain. NitroUI&apos;s WinUI-backed Windows target is now beta, offering native-view reuse for React/TypeScript apps—with significant desktop-API limitations. Community experience Catch-up: a reproducible Rust UI comparison — Kenny Kerr&apos;s ui-compare, published December 17, newly found in the seven-day sweep. Four small apps compare experimental windows-ui, GPUI and WinUI through Rust windows-reactor, with pinned revi</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 20, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/20.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/23.md</guid>
       <pubDate>Fri, 23 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 23, 2026 Coverage: October 22, 08:30 → October 23, 08:30 PDT; seven-day catch-up checked where accessible. Archive: Takeaways Two long-running UI defects now have merged source fixes: NavigationView&apos;s unwanted opening and staggered entrance animations. Neither is verified in a released package. Menu interaction parity and experimental Charts styling remain active developer pain points. New proposals target Window/XAML template pitfalls and reliable app-versus-system theme detection; neither has shipped. Community experience Follow-up: two reported app problems are being routed to Windows, not the SDK. — Issues originally October 20; Microsoft responses October 22. For the WinUI 3 player&apos;s AVC/HEVC playback failure, Microsoft asks for Media Foundation traces and Feedback Hub submission; for stale Advertising ID values in an MSIX app, Microsoft </description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 22, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/22.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/22.md</guid>
-      <pubDate>Thu, 22 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 22, 2026 Coverage: October 21, 08:30 → October 22, 08:30 PDT; seven-day catch-up checked through the same cutoff. Archive: A community WinUI 3 designer has appeared: a Visual Studio 2026 VSIX, with significant compatibility limits—not an official Microsoft designer announcement. Microsoft gives Reactor a detailed public introduction: C#-first MVU on real WinUI controls, explicitly experimental and not a replacement for XAML/MVVM. Several longstanding bugs now have merged source fixes: NavigationView clipping and embedded XAML resource lifetime. Merged is not the same as shipped. Community experience Reactor’s early feedback: less binding plumbing, but where’s the visual workflow? — Microsoft blog comments, October 21–22. Luca Spolidoro likes fewer files and avoiding bindings but says he would miss a designer; Ed Kolis welcomes compile-time che</description>
     </item>
   </channel>
 </rss>
