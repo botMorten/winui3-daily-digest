@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 23, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/23.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/23.md</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 23, 2026 Daily focus: December 22, 08:30–December 23, 08:30 PST · Seven-day catch-up: December 16–23 Archive: A runtime package can say Ok and still be paused. New Windows 10 deployment logs show why checking the installed version alone can miss a failed registration. Two-way x:Bind and dotnet format fixes reached main. Neither merge means the fix is in a released SDK. A screenshot test worth adding: remove an item, wait for layout, then check the image contents. One developer’s 600×240 capture became a nearly blank 4096×3983 bitmap. Community experience Runtime 2.7.2 registration blocks Store updates — WindowsAppSDK #7046, opened December 11 PST, updated December 23. On Windows 10 22H2, the reporter found that the x64 framework showed Status: Ok but SYSTEM: Paused under PackageUserInformation. AppXDeploymentServer logged 0x80074005 during Un</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 22, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/22.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/25.md</guid>
       <pubDate>Sun, 25 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 25, 2026 Coverage: October 24, 08:30–October 25, 08:30 PDT, plus explicitly labeled seven-day catch-up. Archive: Shipping adoption beats framework speculation: missed coverage includes PowerToys moving two utilities to WinUI 3, plus practical Native AOT desktop apps. Watch ItemsView deletion after rebinding: a new minimal repro reports an exception after a valid collection mutation; no confirmed fix yet. Window placement remains design work: new follow-ups expose unpackaged-app, monitor-selection and shutdown-persistence gaps—not a shipped feature. Community experience Annotator pairs WinUI app windows with a native graphics overlay. Developer post, October 23; catch-up. This open-source, public-beta presentation utility uses C#/.NET 10, WinUI 3 and Native AOT on x64/ARM64; its architecture separates platform-free core/workspace logic from Win</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 24, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/24.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/24.md</guid>
-      <pubDate>Sat, 24 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 24, 2026 Primary window: October 23, 08:30 → October 24, 08:30 PDT. Seven-day catch-up: October 17–24; older discoveries are labeled below. Archive: AOT troubleshooting improves: an ItemsSource diagnostic change merged, but it is not a newly shipped fix for missing collection interop. Real app adoption: two missed community posts show WinUI 3 powering a clipboard manager and a Rust-backed file manager, with concrete performance and deployment choices. Reliability still needs careful diagnosis: a new post-standby dispatcher report resembles an older hang superficially, but the scenarios and possible causes remain distinct. Community experience ModernPaste adds faster collection switching and broader localization — catch-up. Reddit r/windowsapps, posted October 22 PDT. The developer&apos;s v1.0.36 announcement adds remappable Selection AI shortcuts, </description>
     </item>
   </channel>
 </rss>
