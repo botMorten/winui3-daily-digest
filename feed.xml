@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 24, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/24.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/24.md</guid>
+      <pubDate>Thu, 24 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 24, 2026 December 23, 08:30–December 24, 08:30 PST · Seven-day catch-up: December 17–24 Archive: DevWinUI 12.1.0 ships a workaround for a crash at 175% scaling. The underlying WinUI bug also reproduces at 125% with ordinary positive padding. A cached-page memory leak fix reached main. The reporter saw about 30 MB of growth per navigation round trip while the managed heap stayed flat. WPF-style APIs are turning up in experimental proposals. Developers are asking whether that adds up to a roadmap. No team commitment surfaced in the discussion. Community experience Hiding a floating window from Alt+Tab can break startup — WindowsAppSDK #7082, December 23 PST. A developer traced a Muse from Meta startup crash on Windows 10 22H2 with runtime 2.7.2 to AppWindow.IsShownInSwitchers = false throwing NotImplementedException (0x80004001). Skipping that </description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 23, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/23.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/26.md</guid>
       <pubDate>Mon, 26 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 26, 2026 Primary window: October 25, 08:30 → October 26, 08:30 PDT. Seven-day catch-up checked; older discoveries labeled below. Archive: Strongest takeaways TableView gets a practical first-party walkthrough, including self-contained deployment guidance—but it remains experimental, not a new stable control release. Real app work exposes the migration details: SCwin fixes navigation flicker and initialization ordering; TypeWhisper restores global mouse shortcuts accidentally lost when removing WPF. NavigationView clipping has a merged source fix. That is progress, not evidence that a fixing NuGet package has shipped. Community experience SoundWin becomes SCwin, with concrete native-app fixes. GitHub release, October 25; Reddit introduction also October 25. This unofficial C#/.NET 8 WinUI 3 SoundCloud client publishes installer/portable builds </description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 25, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/25.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/25.md</guid>
-      <pubDate>Sun, 25 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 25, 2026 Coverage: October 24, 08:30–October 25, 08:30 PDT, plus explicitly labeled seven-day catch-up. Archive: Shipping adoption beats framework speculation: missed coverage includes PowerToys moving two utilities to WinUI 3, plus practical Native AOT desktop apps. Watch ItemsView deletion after rebinding: a new minimal repro reports an exception after a valid collection mutation; no confirmed fix yet. Window placement remains design work: new follow-ups expose unpackaged-app, monitor-selection and shutdown-persistence gaps—not a shipped feature. Community experience Annotator pairs WinUI app windows with a native graphics overlay. Developer post, October 23; catch-up. This open-source, public-beta presentation utility uses C#/.NET 10, WinUI 3 and Native AOT on x64/ARM64; its architecture separates platform-free core/workspace logic from Win</description>
     </item>
   </channel>
 </rss>
