@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 27, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/27.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/27.md</guid>
+      <pubDate>Sun, 27 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 27, 2026 December 26, 08:30–December 27, 08:30 PST · Seven-day catch-up: December 20–27 Archive: Test full-screen transitions with a screen reader running. A developer reproduced a title-bar bug on Windows App SDK 2.7.2 and traced a possible connection to crashes much later in the app. An app-wide theme switch is in prototype. It would cover multiple windows and popups without changing Application.RequestedTheme. Community experience A full-screen crash can look like a ListView bug — Windows App SDK #6981, opened November 17, updated December 27. With content extended into the title bar and page heap enabled, the reporter reproduced the failure on every first SetPresenter(FullScreen) call. They suspect UI Automation clients can delay the release of caption-button objects, explaining why a crash without page heap surfaced during list layout. T</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 26, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/26.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/29.md</guid>
       <pubDate>Thu, 29 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 29, 2026 Coverage: October 28, 08:30–October 29, 08:30 PDT, plus past-week missed coverage. Archive: Today’s takeaways Test the deployed runtime, not just your NuGet version: new reports describe Windows 10 islands rendering problems after shared-runtime servicing and an ARM64EC-specific startup blocker. Yesterday’s hybrid-GPU issue has broader corroboration: MAUI and inbox-app reports add detail, but GPU-preference workarounds depend on display topology. Native adoption has useful engineering receipts: Mole’s developer explains separate platform implementations, shared design tokens, cross-platform tests and Windows-specific shipping friction. Community experience Windows 10 islands: shared-runtime update reportedly makes GDI content transparent. WindowsAppSDK #6909, October 28. A shipping MFC app and official WinForms-islands sample reported</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 28, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/28.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/28.md</guid>
-      <pubDate>Wed, 28 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 28, 2026 Coverage: October 27, 08:30–October 28, 08:30 PDT; seven-day catch-up through the same cutoff. Archive: Today’s takeaways A shipped update, not just merged code: Windows App SDK 2.6.4 brings WinUI crash fixes, more useful DispatcherQueue crash dumps and a VS Code XAML IntelliSense repair. Native-app adoption keeps getting practical: TypeWhisper’s latest WinUI daily adds offline Voxtral dictation, with explicit model-download, GPU/CPU and release-channel boundaries. Accessibility before implementation: Figma’s Accessibility Assistant now has a WinUI 3 target and exportable handoff specs—a useful catch-up for teams whose focus behavior currently lives in someone’s head. Community experience TypeWhisper adds another local speech engine without pretending a daily is stable. GitHub, October 28 release; implementation merged October 27. The</description>
     </item>
   </channel>
 </rss>
