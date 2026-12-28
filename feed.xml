@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 28, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/28.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/28.md</guid>
+      <pubDate>Mon, 28 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 28, 2026 December 27, 08:30–December 28, 08:30 PST · Seven-day catch-up: December 21–28 Archive: Yesterday’s encoding workaround failed on the original reporter’s machine. Windows also reported a successful staging operation without actually staging the older runtime. A flyout can accept keystrokes but still break Chinese input. A new comparison on Windows App SDK 2.7.2 points to a practical fallback. Two WPF migration headaches got experimental implementations: shared grid sizing and taskbar integration. Neither is available in a stable SDK yet. Community experience Runtime 2.7.2: check what Windows actually registered — Windows App SDK #7046, opened December 11 Pacific, updated December 28. On Windows 10 22H2, the original reporter tried both code page 437 and disabling system-wide UTF-8 followed by a reboot. Neither resolved the x64 extens</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 27, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/27.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/30.md</guid>
       <pubDate>Fri, 30 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 30, 2026 Coverage: October 29, 08:30–October 30, 08:30 PDT; seven-day catch-up checked for missed items. Archive: Rendering investigation advances: cross-adapter corruption now has a dual-NVIDIA desktop report, while Microsoft reproduces the Windows 10 top-border-color problem. Neither has a verified shipped fix. Real app adoption: RimestDB’s developer is building a commercial WinUI 3 database client; another team’s testing discussion exposes the cost of scaling interactive Windows UI tests. Tooling versus runtime matters: stale MSIX template dependencies get Microsoft tracking, and .NET 10 template eligibility changes merge—but neither establishes a newly shipped template package. Community experience RimestDB: WinUI 3 for a full database-client workflow. Reddit r/windowsapps, October 29. The developer introduces a Windows-only WinUI 3/.NET c</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 29, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/29.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/29.md</guid>
-      <pubDate>Thu, 29 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 29, 2026 Coverage: October 28, 08:30–October 29, 08:30 PDT, plus past-week missed coverage. Archive: Today’s takeaways Test the deployed runtime, not just your NuGet version: new reports describe Windows 10 islands rendering problems after shared-runtime servicing and an ARM64EC-specific startup blocker. Yesterday’s hybrid-GPU issue has broader corroboration: MAUI and inbox-app reports add detail, but GPU-preference workarounds depend on display topology. Native adoption has useful engineering receipts: Mole’s developer explains separate platform implementations, shared design tokens, cross-platform tests and Windows-specific shipping friction. Community experience Windows 10 islands: shared-runtime update reportedly makes GDI content transparent. WindowsAppSDK #6909, October 28. A shipping MFC app and official WinForms-islands sample reported</description>
     </item>
   </channel>
 </rss>
