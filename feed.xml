@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 29, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/29.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/29.md</guid>
+      <pubDate>Tue, 29 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 29, 2026 December 28, 08:30–December 29, 08:30 PST · Seven-day catch-up: December 22–29 Archive: Clear TreeView.SelectedItem before replacing ItemsSource if the selection is under a collapsed parent. A developer tested that workaround across three SDK versions. Awaiting WebView2 initialization isn’t always enough. Under a different administrator account, the call can reportedly complete with a null browser object. WPF-style modal windows and cancelable closing are up for review. Neither is a shipped WinUI 3 API. Community experience Mumbo moves its macOS-inspired controls into the Windows chat UI — Mumbo, December 27; updated December 29. The Windows client built rows, chat bubbles and input controls separately on each page, so a design change meant repeating the work. The team discarded the sample PR but merged the chat-page implementation a</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 28, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/28.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/31.md</guid>
       <pubDate>Sat, 31 Oct 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — October 31, 2026 Coverage: October 30, 08:30 → October 31, 08:30 PDT; seven-day catch-up for missed items. Archive: Today’s takeaways A new 2.6.4 report exposes a nasty CI trap: dotnet format can succeed despite duplicate generated XAML files and a broken semantic model. There is a documented opt-out to test. Cross-display glyph corruption now has reports on SDK 2.5.1 too; GPU preferences help some configurations, not all applications. DLL-search and NavigationView fixes merged into source, while ARM64EC has a next-release promise. None establishes a newly shipped package fix. Community experience A green formatting gate can hide broken WinUI analysis. WindowsAppSDK issue, October 31: . A developer reports that 2.6.4’s design-time XAML inclusion adds generated files twice to Roslyn’s MSBuildWorkspace; their roughly 40-page app produces 36,311 errors, </description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 30, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/30.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/30.md</guid>
-      <pubDate>Fri, 30 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 30, 2026 Coverage: October 29, 08:30–October 30, 08:30 PDT; seven-day catch-up checked for missed items. Archive: Rendering investigation advances: cross-adapter corruption now has a dual-NVIDIA desktop report, while Microsoft reproduces the Windows 10 top-border-color problem. Neither has a verified shipped fix. Real app adoption: RimestDB’s developer is building a commercial WinUI 3 database client; another team’s testing discussion exposes the cost of scaling interactive Windows UI tests. Tooling versus runtime matters: stale MSIX template dependencies get Microsoft tracking, and .NET 10 template eligibility changes merge—but neither establishes a newly shipped template package. Community experience RimestDB: WinUI 3 for a full database-client workflow. Reddit r/windowsapps, October 29. The developer introduces a Windows-only WinUI 3/.NET c</description>
     </item>
   </channel>
 </rss>
