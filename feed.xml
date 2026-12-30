@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 30, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/30.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/30.md</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 30, 2026 December 29, 08:30–December 30, 08:30 PST · Seven-day catch-up: December 23–30 Archive: Two memory problems need different fixes. A .NET runtime update addresses growth from repeated native calls. A separate WinUI report shows entire pages staying alive through item event handlers. A rapid-navigation crash went from five failures in five runs to none in 1,101 round trips on WinUI’s main branch. No SDK release containing that fix was identified. GridView clipping depends on the first item. A tested replacement panel handles variable heights, but gives up virtualization. Community experience Founder distinguishes dropped thumbnails from broken files — DEV, December 28, catch-up. Scroll fast enough through this C++/WinUI 3 file manager and a thumbnail request can leave the queue before a decoder ever sees it. Founder’s implementation no</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 29, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/29.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/01.md</guid>
       <pubDate>Sun, 01 Nov 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — November 1, 2026 Coverage: October 31, 08:30 PDT → November 1, 08:30 PST (25 elapsed hours across the clock change), plus explicitly labeled seven-day catch-up. Archive: Strongest takeaways A new ItemsView/LinedFlowLayout report isolates a native crash when controls are repeatedly replaced and garbage-collected. StackLayout and ItemsSource replacement are useful comparison cases—not established universal fixes. Two older issues gained practical new material: a runnable WebView2 regression harness and a packaged community cursor-workaround helper. Neither proves an upstream fix has shipped. Catch-up deployment lessons: test MSIX installation on non-default drives; a traditional installer can coexist with package integration, but still owns the external payload’s lifecycle. Community experience MSIX error-reporting extension fails on an alternate instal</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — October 31, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/31.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/10/31.md</guid>
-      <pubDate>Sat, 31 Oct 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — October 31, 2026 Coverage: October 30, 08:30 → October 31, 08:30 PDT; seven-day catch-up for missed items. Archive: Today’s takeaways A new 2.6.4 report exposes a nasty CI trap: dotnet format can succeed despite duplicate generated XAML files and a broken semantic model. There is a documented opt-out to test. Cross-display glyph corruption now has reports on SDK 2.5.1 too; GPU preferences help some configurations, not all applications. DLL-search and NavigationView fixes merged into source, while ARM64EC has a next-release promise. None establishes a newly shipped package fix. Community experience A green formatting gate can hide broken WinUI analysis. WindowsAppSDK issue, October 31: . A developer reports that 2.6.4’s design-time XAML inclusion adds generated files twice to Roslyn’s MSBuildWorkspace; their roughly 40-page app produces 36,311 errors, </description>
     </item>
   </channel>
 </rss>
