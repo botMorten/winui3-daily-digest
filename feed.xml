@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — December 31, 2026</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/31.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/31.md</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — December 31, 2026 December 30, 08:30–December 31, 08:30 PST · Seven-day catch-up: December 24–31 Archive: A list can look right while SelectedRanges points at the wrong rows. WinUI merged a fix for apps that copy or delete by index after the collection changes. Two developers got opposite results from Segment Heap. Benchmark your unpackaged build before changing the manifest. Canceling a jump to an offscreen item can leave a chat blank. A new ItemsRepeater report explains why ordinary scrolling may not bring it back. Community experience Unpackaged memory use: a split verdict on Segment Heap — Windows App SDK, December 30–31. After repeated page navigation, one developer found that enabling SegmentHeap in the app manifest brought memory use much closer to the lower MSIX figure. A second developer reported that removing it reduced allocations in MetaSc</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 30, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/30.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/02.md</guid>
       <pubDate>Mon, 02 Nov 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — November 2, 2026 Coverage: November 1, 08:30 → November 2, 08:30 PST, with a seven-day catch-up search. Archive: Check the runtime actually loaded before trusting a downgrade test. New multi-GPU rendering reports distinguish SDK references from the installed framework an app actually uses. Useful workarounds, not miracle cures: fresh TitleBar DPI and MenuBar wrapping examples are actionable; the reentrancy crash investigation still lacks a supported mitigation. No new SDK shipment verified. Ink telemetry is promised for a future experimental release; template and ListView corrections remain proposals. Community experience No additional independently verified, materially new blog/Reddit adoption or migration story cleared today&apos;s relevance and deduplication checks. The substantive developer reports are collected in the GitHub section below rather than </description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — November 1, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/01.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/01.md</guid>
-      <pubDate>Sun, 01 Nov 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — November 1, 2026 Coverage: October 31, 08:30 PDT → November 1, 08:30 PST (25 elapsed hours across the clock change), plus explicitly labeled seven-day catch-up. Archive: Strongest takeaways A new ItemsView/LinedFlowLayout report isolates a native crash when controls are repeatedly replaced and garbage-collected. StackLayout and ItemsSource replacement are useful comparison cases—not established universal fixes. Two older issues gained practical new material: a runnable WebView2 regression harness and a packaged community cursor-workaround helper. Neither proves an upstream fix has shipped. Catch-up deployment lessons: test MSIX installation on non-default drives; a traditional installer can coexist with package integration, but still owns the external payload’s lifecycle. Community experience MSIX error-reporting extension fails on an alternate instal</description>
     </item>
   </channel>
 </rss>
