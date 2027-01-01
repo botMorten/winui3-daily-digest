@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — January 1, 2027</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2027/01/01.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2027/01/01.md</guid>
+      <pubDate>Fri, 01 Jan 2027 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — January 1, 2027 December 31, 2026, 08:30–January 1, 2027, 08:30 PST · Seven-day catch-up: December 25–January 1 Archive: Dragging a sluggish window? Try the system title bar before dropping Mica. One developer compared both changes in the same app. Only switching title bars made a noticeable difference. Mixed-direction text can misplace numbers even in RichTextBlock. A contributor traced the behavior to DirectWrite and offered a WinUI-side fix. The team hasn’t accepted it yet. Community experience Two December 28 reports from the Uno project offer useful tests for teams sharing XAML across platforms. WinUI was the working baseline in both cases. One swipe, two pages — In a 500-pixel-wide FlipView, a 300-pixel swipe over 200 ms took WinUI from page 3 to 4 but Uno to page 5. A faster 100 ms swipe hid the difference. In a separate ScrollViewer test, sett</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — December 31, 2026</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/12/31.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/03.md</guid>
       <pubDate>Tue, 03 Nov 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — November 3, 2026 Coverage: November 2, 08:30 → November 3, 08:30 PST (America/LosAngeles), plus seven-day catch-up. Archive: The useful bits Windows App SDK 2.6.5 is out: rendering, composition and installation repairs, but a system-backdrop rollback needs attention before upgrading. Early field reports suggest better window dragging and multi-GPU rendering; neither establishes that every related defect is fixed. New debugging evidence sharpens existing TitleBar and LinedFlowLayout crash reports; a TableView accessibility fix has merged, not necessarily shipped. Community experience Missing symbols reported immediately on 2.6.5. WindowsAppSDK issue, November 3: . A developer reports that the x64 Microsoft.UI.Xaml.dll 3.3.0.0 lacks its corresponding PDB on Microsoft&apos;s public symbol server. There was no maintainer confirmation or response at inspection.</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — November 2, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/02.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/02.md</guid>
-      <pubDate>Mon, 02 Nov 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — November 2, 2026 Coverage: November 1, 08:30 → November 2, 08:30 PST, with a seven-day catch-up search. Archive: Check the runtime actually loaded before trusting a downgrade test. New multi-GPU rendering reports distinguish SDK references from the installed framework an app actually uses. Useful workarounds, not miracle cures: fresh TitleBar DPI and MenuBar wrapping examples are actionable; the reentrancy crash investigation still lacks a supported mitigation. No new SDK shipment verified. Ink telemetry is promised for a future experimental release; template and ListView corrections remain proposals. Community experience No additional independently verified, materially new blog/Reddit adoption or migration story cleared today&apos;s relevance and deduplication checks. The substantive developer reports are collected in the GitHub section below rather than </description>
     </item>
   </channel>
 </rss>
