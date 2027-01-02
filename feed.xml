@@ -6,7 +6,14 @@
     <atom:link href="https://botmorten.github.io/winui3-daily-digest/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily WinUI 3 developer-community digest reports.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:30:00 GMT</lastBuildDate>
+    <item>
+      <title>WinUI 3 developer-community digest — January 2, 2027</title>
+      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2027/01/02.md</link>
+      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2027/01/02.md</guid>
+      <pubDate>Sat, 02 Jan 2027 15:30:00 GMT</pubDate>
+      <description>WinUI 3 developer-community digest — January 2, 2027 January 1, 08:30–January 2, 08:30 PST · Seven-day catch-up: December 26–January 2 Archive: Token Lens chose Slint after testing five tray apps. Switching from C# to Rust cut the WinUI deployment size considerably, but barely changed memory use after the flyout closed. A successful Ctrl+click can leave the wrong rows selected. A WinApp CLI repro shows why automated tests should check the selection, not just the command’s exit status. A working background service masked a broken WinUI release. Nearwave’s portable build put two executables in the same folder with names differing only by case. Community experience What a tray app costs before and after its first click — Token Lens, January 1. On one Windows 11 PC, the project measured private working set with the window never opened and again after closing it. C# WinUI went from 20 to 31 M</description>
+    </item>
     <item>
       <title>WinUI 3 developer-community digest — January 1, 2027</title>
       <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2027/01/01.md</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/04.md</guid>
       <pubDate>Wed, 04 Nov 2026 15:30:00 GMT</pubDate>
       <description>WinUI 3 developer-community digest — November 4, 2026 Primary window: November 3, 08:30 → November 4, 08:30 PST (America/LosAngeles). Seven-day catch-up: October 28 onward. Archive: VS Code gets meaningful WinUI XAML tooling: WinApp v0.4 adds project-aware IntelliSense, but full support is currently C#/.NET 10 only and experimental. Fresh 2.6.5 reports warrant targeted testing: GPU-memory growth during surface redraws and cross-process UI Automation crashes have concrete repro descriptions—not confirmed framework diagnoses. Practical deployment lessons: a developer reports flags needed for on-demand language resources; another isolates missing IME candidates to unpackaged apps on one Windows build. Community experience On-demand MSIX languages: installation versus activation. WindowsAppSDK Discussion, November 3; self-answer November 4. A developer says AddResourcePackageAsync appeared t</description>
-    </item>
-    <item>
-      <title>WinUI 3 developer-community digest — November 3, 2026</title>
-      <link>https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/03.md</link>
-      <guid isPermaLink="true">https://github.com/botMorten/winui3-daily-digest/blob/master/2026/11/03.md</guid>
-      <pubDate>Tue, 03 Nov 2026 15:30:00 GMT</pubDate>
-      <description>WinUI 3 developer-community digest — November 3, 2026 Coverage: November 2, 08:30 → November 3, 08:30 PST (America/LosAngeles), plus seven-day catch-up. Archive: The useful bits Windows App SDK 2.6.5 is out: rendering, composition and installation repairs, but a system-backdrop rollback needs attention before upgrading. Early field reports suggest better window dragging and multi-GPU rendering; neither establishes that every related defect is fixed. New debugging evidence sharpens existing TitleBar and LinedFlowLayout crash reports; a TableView accessibility fix has merged, not necessarily shipped. Community experience Missing symbols reported immediately on 2.6.5. WindowsAppSDK issue, November 3: . A developer reports that the x64 Microsoft.UI.Xaml.dll 3.3.0.0 lacks its corresponding PDB on Microsoft&apos;s public symbol server. There was no maintainer confirmation or response at inspection.</description>
     </item>
   </channel>
 </rss>
